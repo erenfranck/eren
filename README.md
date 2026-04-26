@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # oegpp
 
 CREATE DATABASE oegpp; 
@@ -152,3 +153,6 @@ ALTER TABLE administradores
 ALTER COLUMN rol TYPE VARCHAR(50) USING rol::VARCHAR,
 ALTER COLUMN rol SET DEFAULT 'regular';
       
+=======
+# eren
+>>>>>>> 0ea05da9d74701b58831e44eb42bd94aa3173f75
